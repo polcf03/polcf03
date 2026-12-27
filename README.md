@@ -5,13 +5,6 @@ I enjoy designing custom PCBs, writing low-level firmware, and building embedded
 
 ---
 
-## 🪧 About Me
-
-- 🔨 I'm currently working on a Bare-metal Ball and Beam PID control system.
-- 📖 I'm on track for learning more about STM32.
-
----
-
 ## 📂 Featured Projects
 
 | Project | Description | Link |
