@@ -12,7 +12,6 @@ I enjoy designing custom PCBs, writing low-level firmware, and building embedded
 | ⚖️ **Ball Balancer** | Bare-metal Ball and Beam PID control system (STM32F446RE) | [View Code](https://github.com/polcf03/Ball_Balancer) |
 | 🎚️ **Frequency Meter** | Frequency Meter and Signal Generator (Raspberry Pi Pico) | [View Code](https://github.com/polcf03/pico-frecuency-analyzer) |
 | 🌡️ **SPI Digital Thermometer** | TMP121 SPI Controller and 7-Segment Display Driver in VHDL (Basys 3 FPGA) | [View Code](https://github.com/polcf03/tmp121-spi-thermometer-vhdl) |
-| 🔊 **MP3** (Paused) | Portable audio player (STM32F446RE) | [View Code](https://github.com/polcf03/stm32-mp3-player) |
 
 ---
 
